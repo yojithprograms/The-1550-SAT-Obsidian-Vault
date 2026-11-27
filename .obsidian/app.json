@@ -1,0 +1,13 @@
+{
+  "showLineNumber": false,
+  "readableLineLength": true,
+  "defaultViewMode": "preview",
+  "showInlineTitle": true,
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Sessions",
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "showUnsupportedFiles": false,
+  "promptDelete": true
+}

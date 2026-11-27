@@ -1,0 +1,10 @@
+{
+  "theme": "obsidian",
+  "cssTheme": "",
+  "baseFontSize": 16,
+  "enabledCssSnippets": [
+    "sat-brain"
+  ],
+  "showRibbon": true,
+  "accentColor": "#94bdff"
+}
